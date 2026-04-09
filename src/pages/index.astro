@@ -1,0 +1,322 @@
+---
+import Layout from '../layouts/Layout.astro'
+---
+
+<Layout>
+  <!-- Navigation -->
+  <nav class="fixed top-0 w-full z-50 bg-[#fffcf7]/80 backdrop-blur-md shadow-sm font-headline antialiased tracking-tight">
+    <div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+      <div class="text-2xl font-serif italic text-primary">Marina Mello Ateliê</div>
+      <div class="hidden md:flex items-center gap-8">
+        <a class="text-primary font-semibold border-b-2 border-primary pb-1" href="#home">Home</a>
+        <a class="text-on-surface hover:text-primary transition-colors" href="#sobre-mim">Sobre Mim</a>
+        <a class="text-on-surface hover:text-primary transition-colors" href="#portfolio">Portfólio</a>
+        <a class="text-on-surface hover:text-primary transition-colors" href="#como-funciona">Como Funciona</a>
+        <a class="text-on-surface hover:text-primary transition-colors" href="#blog">Blog</a>
+        <a class="text-on-surface hover:text-primary transition-colors" href="#contato">Contato</a>
+      </div>
+      <a class="bg-primary text-on-primary px-6 py-2 rounded-full font-semibold hover:opacity-90 transition-all active:scale-95" href="https://wa.me/5553981649465">WhatsApp</a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="relative min-h-screen flex items-center pt-20 overflow-hidden bg-surface" id="home">
+    <div class="container mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-12 items-center relative z-10">
+      <div class="space-y-8">
+        <h1 class="font-headline text-5xl md:text-7xl text-on-surface leading-tight">
+          Feito à mão, com amor, <span class="italic text-primary">ponto a ponto.</span>
+        </h1>
+        <p class="text-lg md:text-xl text-on-surface-variant max-w-lg leading-relaxed">
+          Peças exclusivas de crochê artesanal para presentear, decorar e encantar. Cada criação carrega afeto, cuidado e muito carinho em cada ponto.
+        </p>
+        <div class="flex flex-wrap gap-4 pt-4">
+          <a class="bg-primary text-on-primary px-8 py-4 rounded-full font-semibold text-lg hover:shadow-xl transition-all active:scale-95 inline-flex items-center gap-2" href="#portfolio">
+            Ver portfólio
+            <span class="material-symbols-outlined">arrow_forward</span>
+          </a>
+          <a class="bg-surface-container-highest text-on-surface px-8 py-4 rounded-full font-semibold text-lg hover:bg-surface-variant transition-all inline-flex items-center gap-2" href="#contato">
+            Fazer um pedido
+          </a>
+        </div>
+      </div>
+      <div class="relative">
+        <div class="absolute -top-12 -left-12 w-64 h-64 bg-secondary-container rounded-full blur-3xl opacity-30"></div>
+        <div class="relative z-10 rounded-[2rem] overflow-hidden shadow-2xl rotate-2 hover:rotate-0 transition-transform duration-700">
+          <img alt="Crochet Artwork" class="w-full h-[600px] object-cover" src="/images/hero.png" />
+        </div>
+        <div class="absolute -bottom-8 -right-8 z-20 bg-surface-container-lowest p-6 rounded-2xl shadow-xl max-w-[200px] -rotate-3">
+          <p class="font-headline italic text-primary text-center">"O toque que faltava no seu lar"</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sobre Mim -->
+  <section class="py-24 bg-surface-container-low" id="sobre-mim">
+    <div class="container mx-auto px-6">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-20 items-center">
+        <div class="order-2 md:order-1 relative">
+          <div class="aspect-[4/5] rounded-3xl overflow-hidden shadow-lg -rotate-3">
+            <img alt="Marina Mello" class="w-full h-full object-cover" src="/images/marina.png" />
+          </div>
+          <div class="absolute -bottom-6 -right-6 bg-secondary text-on-secondary p-8 rounded-2xl max-w-sm rotate-3">
+            <p class="font-headline text-xl italic leading-relaxed">
+              "Não é só crochê. É memória afetiva com forma e cor."
+            </p>
+          </div>
+        </div>
+        <div class="order-1 md:order-2 space-y-6">
+          <h2 class="font-headline text-4xl text-on-surface">Quem faz cada ponto com amor</h2>
+          <div class="space-y-4 text-on-surface-variant leading-relaxed text-lg">
+            <p>Olá, eu sou a Marina! Minha jornada com as agulhas começou como um refúgio e se tornou minha maior paixão. No The Artisanal Studio, transformo fios em histórias e carinho em peças tangíveis.</p>
+            <p>Acredito que o trabalho manual tem o poder de desacelerar o mundo. Cada peça que sai do meu ateliê é única, tecida com paciência e dedicação exclusiva para quem irá recebê-la.</p>
+            <p>Seja um amigurumi para uma nova vida ou um conjunto de mesa para reunir a família, meu objetivo é sempre o mesmo: levar beleza e aconchego através do meu fazer.</p>
+          </div>
+          <div class="pt-6">
+            <span class="material-symbols-outlined text-5xl text-primary-dim">signature</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio / Categorias -->
+  <section class="py-24 bg-surface" id="portfolio">
+    <div class="container mx-auto px-6">
+      <div class="text-center mb-16 space-y-4">
+        <h2 class="font-headline text-4xl md:text-5xl text-on-surface">O que você encontra aqui</h2>
+        <div class="w-24 h-1 bg-primary mx-auto rounded-full"></div>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <!-- Amigurumis -->
+        <div class="group relative rounded-3xl overflow-hidden aspect-square md:col-span-2">
+          <img alt="Amigurumis" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="/images/amigurumis.png" />
+          <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end p-8">
+            <h3 class="text-white font-headline text-3xl">Amigurumis &amp; Bonecas</h3>
+          </div>
+        </div>
+        <!-- Baby Decor -->
+        <div class="group relative rounded-3xl overflow-hidden aspect-square md:aspect-auto md:h-full">
+          <img alt="Baby Decor" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="/images/baby-decor.png" />
+          <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end p-8">
+            <h3 class="text-white font-headline text-3xl">Enxoval &amp; Decoração de Bebê</h3>
+          </div>
+        </div>
+        <!-- Religious -->
+        <div class="group relative rounded-3xl overflow-hidden aspect-square">
+          <img alt="Religious" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="/images/religious.png" />
+          <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end p-8">
+            <h3 class="text-white font-headline text-3xl">Com Fé &amp; Amor</h3>
+          </div>
+        </div>
+        <!-- Home Decor -->
+        <div class="group relative rounded-3xl overflow-hidden aspect-[16/9] md:col-span-2">
+          <img alt="Home Decor" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="/images/home-decor.png" />
+          <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end p-8">
+            <h3 class="text-white font-headline text-3xl">Decoração &amp; Mesa Posta</h3>
+          </div>
+        </div>
+        <!-- Kits Presente -->
+        <div class="group relative rounded-3xl overflow-hidden aspect-square">
+          <div class="absolute inset-0 bg-secondary-container/80 flex flex-col items-center justify-center p-8 text-center space-y-4">
+            <span class="material-symbols-outlined text-6xl text-on-secondary-container">featured_seasonal_and_gifts</span>
+            <h3 class="font-headline text-2xl text-on-secondary-container">Kits Presente</h3>
+            <p class="text-on-secondary-container/80">Combinações prontas e embaladas com todo carinho para surpreender.</p>
+            <button class="mt-4 border-b border-on-secondary-container text-on-secondary-container font-semibold">Ver Opções</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Como Funciona -->
+  <section class="py-24 bg-surface-container-high overflow-hidden" id="como-funciona">
+    <div class="container mx-auto px-6">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+        <div>
+          <h2 class="font-headline text-4xl md:text-5xl text-on-surface mb-12">Sua ideia vira realidade em 3 passos</h2>
+          <div class="space-y-12 relative">
+            <!-- Step 1 -->
+            <div class="flex gap-6 items-start relative z-10">
+              <div class="w-12 h-12 rounded-full bg-primary text-on-primary flex items-center justify-center shrink-0 font-bold text-xl">1</div>
+              <div class="space-y-2">
+                <h3 class="text-xl font-bold text-on-surface">Conte sua ideia</h3>
+                <p class="text-on-surface-variant">Compartilhe suas cores preferidas, tamanhos e o estilo que você imagina para a peça.</p>
+              </div>
+            </div>
+            <!-- Step 2 -->
+            <div class="flex gap-6 items-start relative z-10">
+              <div class="w-12 h-12 rounded-full bg-primary text-on-primary flex items-center justify-center shrink-0 font-bold text-xl">2</div>
+              <div class="space-y-2">
+                <h3 class="text-xl font-bold text-on-surface">Receba um orçamento</h3>
+                <p class="text-on-surface-variant">Analiso cada detalhe e envio uma proposta personalizada com prazos e valores.</p>
+              </div>
+            </div>
+            <!-- Step 3 -->
+            <div class="flex gap-6 items-start relative z-10">
+              <div class="w-12 h-12 rounded-full bg-primary text-on-primary flex items-center justify-center shrink-0 font-bold text-xl">3</div>
+              <div class="space-y-2">
+                <h3 class="text-xl font-bold text-on-surface">Sua peça chega até você</h3>
+                <p class="text-on-surface-variant">Após a produção artesanal, sua criação é embalada com afeto e enviada com segurança.</p>
+              </div>
+            </div>
+            <!-- Stitch line connecting dots -->
+            <div class="absolute left-6 top-6 bottom-6 w-0.5 border-l-2 border-dashed border-primary/30 -z-0"></div>
+          </div>
+        </div>
+        <div class="relative">
+          <div class="bg-surface-container-lowest p-12 rounded-[3rem] shadow-xl relative z-10">
+            <span class="material-symbols-outlined text-8xl text-secondary/20 absolute -top-10 -right-5 rotate-12" style="font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24">nest_eco_leaf</span>
+            <img alt="Process" class="rounded-2xl w-full h-80 object-cover mb-8" src="/images/process.png" />
+            <blockquote class="text-center italic text-lg text-on-surface-variant">
+              "Cada laçada é dada pensando no sorriso de quem vai receber."
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Blog Section -->
+  <section class="py-24 bg-surface" id="blog">
+    <div class="container mx-auto px-6">
+      <div class="flex justify-between items-end mb-16">
+        <div class="space-y-4">
+          <h2 class="font-headline text-4xl text-on-surface">Do ateliê para você</h2>
+          <p class="text-on-surface-variant">Dicas, bastidores e novidades sobre o mundo do crochê.</p>
+        </div>
+        <a class="hidden md:flex items-center gap-2 text-primary font-semibold hover:gap-4 transition-all" href="#">
+          Ver todo o blog
+          <span class="material-symbols-outlined">arrow_right_alt</span>
+        </a>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <!-- Blog Card 1 -->
+        <article class="bg-surface-container-low rounded-3xl overflow-hidden hover:shadow-lg transition-all border border-outline-variant/10">
+          <div class="h-56 overflow-hidden">
+            <img alt="Blog Post 1" class="w-full h-full object-cover" src="/images/blog1.jpg" />
+          </div>
+          <div class="p-8 space-y-4">
+            <span class="text-xs font-bold tracking-widest text-primary uppercase">Dicas e Cuidados</span>
+            <h3 class="font-headline text-xl text-on-surface leading-snug">Como lavar e conservar suas peças de crochê</h3>
+            <p class="text-on-surface-variant text-sm line-clamp-2">Aprenda o passo a passo para manter suas peças artesanais novas por muito mais tempo.</p>
+            <a class="inline-block pt-4 text-primary font-bold text-sm" href="#">Ler mais</a>
+          </div>
+        </article>
+        <!-- Blog Card 2 -->
+        <article class="bg-surface-container-low rounded-3xl overflow-hidden hover:shadow-lg transition-all border border-outline-variant/10">
+          <div class="h-56 overflow-hidden">
+            <img alt="Blog Post 2" class="w-full h-full object-cover" src="/images/blog2.png" />
+          </div>
+          <div class="p-8 space-y-4">
+            <span class="text-xs font-bold tracking-widest text-primary uppercase">Inspiração</span>
+            <h3 class="font-headline text-xl text-on-surface leading-snug">Tendências de decoração afetiva para quartos de bebê</h3>
+            <p class="text-on-surface-variant text-sm line-clamp-2">O crochê está voltando com tudo na decoração infantil. Veja como usar.</p>
+            <a class="inline-block pt-4 text-primary font-bold text-sm" href="#">Ler mais</a>
+          </div>
+        </article>
+        <!-- Blog Card 3 -->
+        <article class="bg-surface-container-low rounded-3xl overflow-hidden hover:shadow-lg transition-all border border-outline-variant/10">
+          <div class="h-56 overflow-hidden">
+            <img alt="Blog Post 3" class="w-full h-full object-cover" src="/images/blog3.jpg" />
+          </div>
+          <div class="p-8 space-y-4">
+            <span class="text-xs font-bold tracking-widest text-primary uppercase">Bastidores</span>
+            <h3 class="font-headline text-xl text-on-surface leading-snug">A escolha dos fios: Qualidade que faz a diferença</h3>
+            <p class="text-on-surface-variant text-sm line-clamp-2">Entenda por que usamos apenas fibras naturais e fios premium no nosso ateliê.</p>
+            <a class="inline-block pt-4 text-primary font-bold text-sm" href="#">Ler mais</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contato Section -->
+  <section class="py-24 bg-surface-container-lowest" id="contato">
+    <div class="container mx-auto px-6">
+      <div class="max-w-4xl mx-auto bg-surface rounded-[3rem] shadow-2xl overflow-hidden grid grid-cols-1 md:grid-cols-2">
+        <div class="p-12 space-y-8 bg-secondary text-on-secondary">
+          <h2 class="font-headline text-4xl">Vamos conversar?</h2>
+          <p class="opacity-90">Adoraria ouvir sua ideia e transformá-la em algo especial. Escolha o melhor canal para você:</p>
+          <div class="space-y-6">
+            <a class="flex items-center gap-4 hover:translate-x-2 transition-transform" href="https://wa.me/5553981649465">
+              <span class="w-12 h-12 bg-white/20 rounded-full flex items-center justify-center">
+                <span class="material-symbols-outlined">chat</span>
+              </span>
+              <div>
+                <p class="text-xs uppercase font-bold tracking-widest opacity-70">WhatsApp</p>
+                <p class="text-lg">(53) 98164-9465</p>
+              </div>
+            </a>
+            <a class="flex items-center gap-4 hover:translate-x-2 transition-transform" href="#">
+              <span class="w-12 h-12 bg-white/20 rounded-full flex items-center justify-center">
+                <span class="material-symbols-outlined">photo_camera</span>
+              </span>
+              <div>
+                <p class="text-xs uppercase font-bold tracking-widest opacity-70">Instagram</p>
+                <p class="text-lg">@marinamelloatelie</p>
+              </div>
+            </a>
+            <a class="flex items-center gap-4 hover:translate-x-2 transition-transform" href="mailto:marinamelloc@gmail.com">
+              <span class="w-12 h-12 bg-white/20 rounded-full flex items-center justify-center">
+                <span class="material-symbols-outlined">mail</span>
+              </span>
+              <div>
+                <p class="text-xs uppercase font-bold tracking-widest opacity-70">Email</p>
+                <p class="text-lg">marinamelloc@gmail.com</p>
+              </div>
+            </a>
+          </div>
+        </div>
+        <div class="p-12 space-y-6">
+          <form class="space-y-4">
+            <div class="space-y-1">
+              <label class="text-sm font-semibold text-on-surface-variant">Nome Completo</label>
+              <input class="w-full bg-surface-container-low border-none rounded-xl p-4 focus:ring-2 focus:ring-primary/20 transition-all" placeholder="Como quer ser chamado(a)?" type="text" />
+            </div>
+            <div class="space-y-1">
+              <label class="text-sm font-semibold text-on-surface-variant">Seu Email</label>
+              <input class="w-full bg-surface-container-low border-none rounded-xl p-4 focus:ring-2 focus:ring-primary/20 transition-all" placeholder="email@exemplo.com" type="email" />
+            </div>
+            <div class="space-y-1">
+              <label class="text-sm font-semibold text-on-surface-variant">Mensagem</label>
+              <textarea class="w-full bg-surface-container-low border-none rounded-xl p-4 focus:ring-2 focus:ring-primary/20 transition-all" placeholder="Conte-me um pouco sobre o que você procura..." rows="4"></textarea>
+            </div>
+            <button class="w-full bg-primary text-on-primary py-4 rounded-full font-bold text-lg hover:shadow-lg active:scale-95 transition-all" type="submit">Enviar Mensagem</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="w-full border-t border-secondary/10 bg-surface">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 px-12 py-16 max-w-7xl mx-auto text-center md:text-left">
+      <div class="space-y-4">
+        <div class="text-xl font-serif text-secondary">Marina Mello Ateliê</div>
+        <p class="font-body text-sm leading-relaxed text-on-surface/70">Transformando fios em afeto. Atendimento personalizado para criar peças que duram gerações.</p>
+      </div>
+      <div class="flex flex-col gap-4">
+        <h4 class="font-bold text-secondary">Links Rápidos</h4>
+        <a class="text-on-surface/70 hover:text-primary transition-all" href="#home">Home</a>
+        <a class="text-on-surface/70 hover:text-primary transition-all" href="#portfolio">Portfólio</a>
+        <a class="text-on-surface/70 hover:text-primary transition-all" href="#sobre-mim">Sobre Mim</a>
+        <a class="text-on-surface/70 hover:text-primary transition-all" href="#blog">Blog</a>
+      </div>
+      <div class="flex flex-col gap-4">
+        <h4 class="font-bold text-secondary">Social</h4>
+        <div class="flex justify-center md:justify-start gap-4">
+          <a class="text-on-surface/70 hover:text-primary transition-all" href="#">Instagram</a>
+          <a class="text-on-surface/70 hover:text-primary transition-all" href="https://wa.me/5553981649465">WhatsApp</a>
+          <a class="text-on-surface/70 hover:text-primary transition-all" href="mailto:marinamelloc@gmail.com">Email</a>
+        </div>
+        <p class="mt-8 font-body text-sm leading-relaxed text-on-surface/70">&copy; 2024 Marina Mello Ateliê. Crafted with love.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a class="fixed bottom-8 right-8 z-50 bg-[#25D366] text-white p-4 rounded-full shadow-2xl hover:scale-110 transition-transform flex items-center justify-center" href="https://wa.me/5553981649465">
+    <span class="material-symbols-outlined text-3xl">chat</span>
+  </a>
+</Layout>
